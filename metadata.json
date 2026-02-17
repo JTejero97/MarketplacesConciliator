@@ -1,0 +1,5 @@
+{
+  "name": "Conciliador de Pagos",
+  "description": "Herramienta para conciliar reportes de pagos de marketplaces.",
+  "requestFramePermissions": []
+}
